@@ -358,3 +358,22 @@ When you open Home Assistant for the first time, the **Preparing Home Assistant*
 4. [Reach out to our community for help](/help/).
 
 {% enddetails %}
+
+{% details "Intel Compute Stick Doesn't Recognize USB Thumb Drive" %}
+
+### Symptom: Intel Compute Stick Doesn't Recognize USB Thumb Drive
+
+When using Method 1 to install on a Mini-PC, and you insert the thumb drive loaded with Home Assistant Installer, the Mini-PC BIOS doesn't list the drive.
+
+#### Resolution
+
+1. Make sure the BIOS settings are as follows:
+  - Make sure the UEFI Boot mode is enabled. Choose UEFI, not Legacy or CSM.
+  - Disable Secure Boot.
+  - If the BIOS has a SATA mode setting, set it to AHCI, not RAID or RST.
+  - If the BIOS has a setting for booting from USB devices, enable it.
+  - Select 64-bit Windows, not 32-bit Windows.
+2. Restart the Compute Stick.
+3. [Reach out to our community for help](/help/).
+
+{% enddetails %}
